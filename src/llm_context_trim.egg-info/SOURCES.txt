@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/llm_context_trim/__init__.py
+src/llm_context_trim/core.py
+src/llm_context_trim/py.typed
+src/llm_context_trim.egg-info/PKG-INFO
+src/llm_context_trim.egg-info/SOURCES.txt
+src/llm_context_trim.egg-info/dependency_links.txt
+src/llm_context_trim.egg-info/requires.txt
+src/llm_context_trim.egg-info/top_level.txt
+tests/test_trim.py
